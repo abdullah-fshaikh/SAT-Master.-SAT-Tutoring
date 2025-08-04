@@ -1,0 +1,232 @@
+/* Common Styles */ 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    text-decoration: none;
+    list-style-type: none;
+    font-family: "Shippori Antique B1";
+}
+
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+
+/* End of Common Styles */
+
+
+
+/* Hero Section */
+.hero-section {
+    height: 60vh;
+    background-image: url('https://images.unsplash.com/photo-1434030216411-0b793f4b4173?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2000&q=80');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content {
+    text-align: center;
+    color: white;
+    max-width: 800px;
+    padding: 0 2rem;
+    opacity: 0;
+    animation: fadeInUp 1.5s ease-out 0.5s forwards;
+}
+
+.hero-quote {
+    font-family: 'Boldonse', sans-serif;
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.5;
+    margin-bottom: 2rem;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-author {
+    font-family: 'Shippori Antique B1', sans-serif;
+    font-size: 2rem;
+    font-style: italic;
+    opacity: 0.9;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+    margin-top: 1rem;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.section-title {
+    font-size: 4rem;
+    font-family: 'Boldonse', sans-serif;
+    text-align: center;
+    margin-bottom: 9rem;
+    padding-top: 9rem;
+    background: linear-gradient(to right, rgb(0, 132, 255), rgb(225, 0, 255));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    opacity: 0;
+     animation: fadeInUp 1.5s ease-out 1s forwards;
+     position: relative;
+}
+
+.back-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(to right, rgb(100, 120, 200), rgb(40, 90, 150));
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(134, 157, 248, 0.3);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.back-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(134, 157, 248, 0.4);
+    background: linear-gradient(to right, rgb(100, 120, 200), rgb(40, 90, 150));
+}
+
+.back-btn::before {
+    content: '←';
+    color: rgb(255, 255, 255);
+    font-size: 28px;
+    font-weight: 900;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    line-height: 1;
+}
+
+.practice {
+    background: white;
+    background: linear-gradient(to right, #c0e4f3, #fae3fa);
+}
+
+.practice-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.practice-card {
+    background: #f8fafc;
+    margin: 2rem;
+    border-radius: 16px;
+    text-align: center;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+    width: 80%;
+    margin-bottom: 10rem;
+    height: 15rem;
+    opacity: 0;
+     animation: fadeInUp 1.5s ease-out 1.5s forwards;
+}
+
+.practice-card:hover {
+    border-color: #2563eb;
+    transform: translateY(-3px);
+}
+
+.practice-card h3 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    margin-top: 2rem;
+    color: #1e293b;
+}
+
+.practice-card p {
+    color: #64748b;
+    margin-bottom: 1.5rem;
+}
+
+.btn-primary {
+    font-family: 'Shippori Antique B1', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 15px 30px;
+    margin-right: 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    background: linear-gradient(to right, rgb(134, 157, 248), rgb(50, 117, 180));
+    color: white;
+    box-shadow: 0 4px 15px rgba(134, 157, 248, 0.3);
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.btn-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgb(100, 120, 200), rgb(40, 90, 150));
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 1;
+}
+
+.btn-primary:hover::before {
+    opacity: 1;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(134, 157, 248, 0.4);
+}
+
+.btn-primary span {
+    position: relative;
+    z-index: 2;
+}
+
+.load-more-btn{
+    width: 100rem;
+    margin-bottom: 3rem;
+    margin-left: 50rem;
+    margin-right: 4rem;
+    opacity: 0;
+    animation: fadeInUp 1.5s ease-out 2s forwards;
+}
